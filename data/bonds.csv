@@ -1,0 +1,7 @@
+bond_id,face_value,coupon_rate,years_to_maturity,yield_to_maturity,frequency,quantity
+BOND001,1000,0.035,2,0.041,2,25
+BOND002,1000,0.045,5,0.048,2,40
+BOND003,1000,0.055,10,0.052,2,30
+BOND004,1000,0.025,3,0.038,2,50
+BOND005,1000,0.060,15,0.057,2,20
+BOND006,1000,0.040,7,0.046,2,35
